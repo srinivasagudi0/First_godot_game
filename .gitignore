@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.godot/
+
+# Godot editor/import caches and generated metadata
+*.uid
+*.import
+
+# OS/editor noise
+.DS_Store
+.vscode/
